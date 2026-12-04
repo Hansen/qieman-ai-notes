@@ -1,0 +1,24 @@
+第5天群内老师分享的飞书文档，2026-12-04 在未登录状态下会跳转到飞书登录页，因此未能把网页正文抓取到本地。本地已保存：抖音精选手册.pdf、同学们关注账号表（xlsx 及文字版 md）、提示词与作业原文、抖音/飞书官方 CLI 安装指南。
+
+未能抓取、仍请自行打开的飞书链接（作业提交表不归档）：
+
+上午资料：
+- IP定位：https://sakuraoxo.feishu.cn/wiki/UyKVwMYL5ieecRkbGHEcCWSIngc
+- 访谈问题：https://sakuraoxo.feishu.cn/wiki/Pg5YwdRMfi2w4fkICsccwTVanRf
+- 抖音知识作者成长手册：https://sakuraoxo.feishu.cn/wiki/AIbcwhFAViYkFqklsH7caVexnld
+- 另一份同名手册链接（喂鱼 12:56 发送）：https://xuqiwei1986.feishu.cn/wiki/RTHCwAHKni1Z0fkWseuct0KRncc
+
+同学关注账号飞书表（本地已有导出表）：
+- https://sakuraoxo.feishu.cn/wiki/Kx13wngWvitHIIkqWY8cF8Jinnh?table=tblJh77nwtOiEqpv&view=vewL4IV0wb
+
+课下选读：
+- 网感锻炼：https://sakuraoxo.feishu.cn/wiki/Yet2w9djLibKI2kH77GcZYEenpb
+- IP方案：https://sakuraoxo.feishu.cn/wiki/XlQawamu9idIOQkzoHqcNHuKn3g
+- 500w粉一线MCN编导工作方法 从日常内容到商单：https://sakuraoxo.feishu.cn/wiki/PNH0wilqrijRNekql85cSaHcnje
+
+同学吴婉祯分享的上午思维导图和录音转文字（同学笔记，不用于改写老师讲课正文）：
+- 思维导图：https://ccnimt9n7zwx.feishu.cn/wiki/WFyxwkFobi2lsdkhdIKcqJNcnLf
+- 录音转文字：https://ccnimt9n7zwx.feishu.cn/docx/G7V7dDqWHo2hcoxQIsCcxJAAnBb
+
+作业提交表（按规则不归档表内填写内容，只留链接）：
+- https://sakuraoxo.feishu.cn/share/base/form/shrcnz41W37vJyPDCaAEOefrmyh
