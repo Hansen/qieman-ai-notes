@@ -1,0 +1,63 @@
+# 炼功令｜第六关·聚魂（群内最新版）
+
+来源：喂鱼老师，微信群，2026-12-05 23:36（包2-晚上补交/聊天记录.txt）
+另：喂鱼 2026-12-06 00:09 补充加分作业；00:14 确认关注列表截图即可。
+
+正文要点（按群通知原文整理，不改要求）：
+
+今天小陈老师与兆基老师倾囊相授。按步骤通关，切勿跳步。
+
+第一式：笔记 + AI 成绩单（每日必修）
+- 整理今天的课堂笔记，让 AI 出题打分，生成成绩单
+- 把所有笔记汇总到一起，提交一个 HTML 链接即可
+
+第二式：完善两个平台，都要发布到 workbuddy 和 github 上
+- 内容：1. 直播监控平台 2. 完善热点监控平台
+- 要求：带大冰的小屋标签；作业提交传链接
+
+第三式：完成 AI 自动直播切片剪辑 skill，都要发布到 workbuddy 和 github 上
+- 要求：带大冰的小屋标签；作业提交传链接
+
+第四式：使用自动直播切片剪辑 skill 制作两条视频
+- 内容：1. 大冰老师直播切片 2. 小屋歌手直播切片
+- 要求：使用自动封面制作 skill 制作封面（适配多种比例，包括竖屏与横屏）；编写好发布信息后的发布界面截图，不用发布出去，给发布界面截图
+
+第五式：发布视频
+- 内容：不限，时长至少 20 秒以上
+- 要求：提交抖音平台视频链接；添加大冰的小屋标签
+
+护体心法：
+- 笔记和作业分开交，别交错入口
+- 笔记提交入口：https://sakuraoxo.feishu.cn/share/base/form/shrcnzhbD1ocTff7AoHNnIJtmFe （汇总笔记 HTML 链接 + 成绩单）
+- 作业提交入口：https://sakuraoxo.feishu.cn/share/base/form/shrcnYS20W9cz3U08r4DZMWZ0vd （两个平台链接、切片 skill 链接、两条切片的发布界面截图、抖音视频链接）
+- 助教验收打分后才算出关
+- 截止时间：明早 8:00 前（即 2026-12-06 08:00，北京时间）
+- 明早 9:00–9:20 签到，9:30 开课
+
+加分作业【+2】：准备对标账号——关注 30 个相关赛道的人；关注列表截图即可。
+
+相关群内链接（喂鱼，当晚）：
+- 做号最基础最小白流程：https://sakuraoxo.feishu.cn/wiki/Dtu5wDtv9iNRZ7kvXMXcFtuPn1B?from=from_copylink
+- 呈现形式：https://sakuraoxo.feishu.cn/wiki/BB9dw3bLDiAkeHkNVTsciKhrnCf
+- 抖音示例视频：https://www.douyin.com/video/7641677068539093093
+- 话题：#vibe知识大赏
+
+兆基 23:41–23:42 课堂资料（文件在 包2-晚上补交/聊天记录内的图片、视频和文件/）：
+1. 直播连麦切片剪辑skill.zip
+2. 水墨3D-skill.zip
+3. 14 款风格 skill 和文章拆解：https://github.com/chenyuxiaojin/ai-video-skills
+4. 音效-skill.zip
+5. 小屋歌手演出直播切片Skill(1).zip
+6. 热点监控工作台 Skill.zip
+7. 作品双平台自动发布 Skill.zip
+兆基小工具 Github 总仓库：https://github.com/AidenXu-1
+- Lulu 运营助手：https://github.com/AidenXu-1/Lulu
+- 弦外屋 音乐助手：https://github.com/AidenXu-1/Xianwaiwu
+- GD音乐台 国际：https://music.gdstudio.xyz/ 国内：https://music.gdstudio.org/
+- AI HOT：https://aihot.news/
+
+麦先生 2026-12-06 00:21：百度网盘「D6 1205」今天全天的录像
+https://pan.baidu.com/s/1sIGiC8WWFLLR78a9e6_YxA?pwd=ox06
+（本包未包含录音 37–42、44）
+
+注意：群聊里有小陈老师关于网络直连和 Fish Audio API 的课堂提示，正式笔记不得写入课堂网络配置细节或 API 密钥。
